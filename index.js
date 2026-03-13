@@ -43,3 +43,5 @@ res.write("invalid request")
 })
 
 app.listen(4545,()=>{console.log("server running")})
+
+console.log("hi")
